@@ -32,3 +32,6 @@ def main():
     word_counts = count_words(text)
     top_words = get_top_words(word_counts)
     write_result(output_file, top_words)
+
+if __name__ == "__main__":
+    main()
